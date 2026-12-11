@@ -9,3 +9,5 @@ header{padding:20px max(4%,calc((100% - 1240px)/2));}nav summary::-webkit-detail
 body[data-page="gallery"] #interactive img,body[data-page="lessons"] #interactive img{width:100%;height:auto;max-height:420px;object-fit:contain;border-radius:12px;margin:6px 0;}
 
 body[data-page="home"] .hero-photo img{object-position:center 45%;filter:none;}
+
+.guide[hidden]{display:none!important}.guide-controls{margin-bottom:20px;display:flex;flex-wrap:wrap;gap:16px;align-items:end}.guide-controls label{flex:1;min-width:180px}.guide progress{width:100%;accent-color:#657d57}.guide-warning{padding:10px;background:#f4eadb;border-radius:10px}.guide button{margin:5px 5px 0 0}@media print{.guide-controls,.guide button{display:none!important}}
